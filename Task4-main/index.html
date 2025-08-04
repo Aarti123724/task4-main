@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Full Project Implementation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <h1>My Projects</h1>
+    <ul>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#todo">To-Do App</a></li>
+      <li><a href="#product-list">Product List</a></li>
+    </ul>
+  </nav>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="section">
+    <h2>Personal Portfolio</h2>
+    <p>This section contains your portfolio details.</p>
+    <div class="portfolio-content">
+      <img src="aarti.jpg" alt="Your Image" class="portfolio-img" /> 
+      <div>
+        <h3>Aarti Chhimpa</h3>
+        <p>I’m a Web developer with a strong interest in building responsive and user-friendly websites. I enjoy turning ideas into reality using HTML, CSS, and JavaScript. I'm currently learning modern web development practices and love experimenting with animations, layouts, and interactive features.</p> <!--set according to you aarti-->
+      </div>
+    </div>
+    <div class="projects">
+      <h3>Projects</h3>
+      <ul>
+        <li>Aarti’s Stylish eCommerce Website<br>
+A modern, animated, and responsive shopping site built using HTML, CSS, and JavaScript.<br>
+Includes product listings, a dynamic cart, and real-time total calculation.<br>
+GitHub: <a href="https://github.com/Aarti123724/Ecommerce-website.git">github.com/yourusername/ecommerce-website</a>
+
+
+</li> 
+      </ul>
+    </div>
+    <div class="contact">
+      <h3>Contact Me</h3>
+      <form>
+        <input type="text" placeholder="Your Name" />
+        <input type="email" placeholder="Your Email" />
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- To-Do List Section -->
+  <section id="todo" class="section">
+    <h2>To-Do List App</h2>
+    <div class="todo-app">
+      <input type="text" id="taskInput" placeholder="Add a new task..." />
+      <button onclick="addTask()">Add</button>
+      <ul id="taskList"></ul>
+    </div>
+  </section>
+
+  <!-- Product Listing Section -->
+  <section id="product-list" class="section">
+    <h2>Product Listing Page</h2>
+    <div class="filters">
+      <select id="categoryFilter" onchange="filterProducts()">
+        <option value="all">All Categories</option>
+        <option value="Beauty">Beauty</option>
+        <option value="Lipstick">Lipstick</option>
+      </select>
+
+      <select id="sortFilter" onchange="sortProducts()">
+        <option value="default">Sort By</option>
+        <option value="price">Price</option>
+        <option value="rating">Rating</option>
+      </select>
+    </div>
+    <div class="product-grid" id="productGrid">
+      <!-- Products render here -->
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
